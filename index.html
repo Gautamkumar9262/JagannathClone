@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"/>
+  <title>Document</title>
+  <style>
+    * {margin:0; padding:0; box-sizing:border-box;}
+    nav {width:100%; position:sticky; top:0; z-index:100;}
+
+    /* Top Nav */
+    .t-nav {
+        display:flex;
+        justify-content:space-between; 
+        align-items:center;
+        background-color:#ff4f00; 
+        color:white; 
+        padding:0.5rem 5rem;
+        font-family:Arial, sans-serif;
+    }
+    .l-nav, .r-nav {
+        display:flex; 
+        gap:20px;
+    }
+    .con {
+        color:white; 
+        text-decoration:none; 
+        font-size:14px;
+    }
+    .con i {
+        margin-right:8px;
+    }
+    .con:hover {
+        text-decoration:underline;
+    }
+    @media screen and (max-width:768px){
+      .t-nav{
+        justify-content:space-around;
+      }
+      .r-nav > .Addmission, .contact, .l-nav > .email{
+        display:none;
+      }
+      .r-nav::after{
+        content:'🖱️apply now'; 
+        display:table; 
+        clear:both;
+      }
+    }
+
+    /* Second Nav */
+    .sec-nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center;
+      padding:1rem 4rem; 
+      background:#fff; 
+      box-shadow:0 2px 4px rgba(0,0,0,0.1);
+      position:relative;
+    }
+    .left>.logo img {
+        height:50px; 
+        align-items:center;
+    }
+    .left p {
+        font-size:14px; 
+        color:red; 
+        margin-top:5px;
+    }
+    .btn {
+      background:#ff4f00; 
+      color:#fff; 
+      border:none; 
+      padding:15px 30px;
+      font-size:16px; 
+      cursor:pointer; 
+      border-radius:5px;
+    }
+        .link{
+      display:flex; 
+      justify-content:space-around; 
+      background:#f1ecec; 
+      padding:10px 0; 
+      font-size:16px;
+
+
+
+      a{
+        text-decoration: none;
+        color: rgb(103, 98, 98);
+        font-weight: 550;
+        font-family: sans-serif;
+      }
+
+    }
+
+    /* Hamburger */
+    .toggle-label {
+        cursor:pointer; 
+        font-size:30px; 
+        display:none;
+    }
+    @media (max-width:952px){ 
+      .link{
+        display: none;
+      }
+        .toggle-label{
+            display:block;
+        } .btn{display:none;} 
+    }
+
+
+
+    /* Sidebar Menu */
+    .sidebar {
+      position:fixed; 
+      top:0; 
+      left:-250px; 
+      width:250px; 
+      height:100%;
+      background:#f1ecec; 
+      box-shadow:2px 0 5px rgba(0,0,0,0.2);
+      overflow-y:auto; 
+      transition:left 0.3s ease; 
+      padding:20px;
+      z-index:2000;
+    }
+    .sidebar.active {
+        left:0;
+    }
+    .sidebar a {
+      display:block; 
+      padding:10px 0; 
+      text-decoration:none;
+      color:black; 
+      font-size:16px;
+    }
+    .sidebar a:hover {
+        background:#000; 
+        color:#ff4f00; 
+        padding-left:10px;
+    }
+    .close-btn {
+      font-size:25px; 
+      cursor:pointer; 
+      color:#ff4f00; 
+      text-align:right;
+      display:block; 
+      margin-bottom:20px;
+    }
+
+    .image-container img {
+      text-align:center; 
+      width: 100%;
+      height: 70vh;
+    }
+    .slider-down-wala{
+      margin-top: 1rem;
+      width: 100%;
+      display: flex; 
+      justify-content: space-between; 
+    }
+      .right-wala{
+      display: flex;
+      justify-content: space-around;
+      width: 50%; 
+      img{
+        width: 600px;
+      }
+    }
+      .left-wala{
+          justify-content: space-around;
+          width: 50%;
+          float: right;
+          padding: 10px 20px;
+
+      }
+      .button-card{
+        width: 35rem;
+        height: 20rem;
+        background-color: #ff4f00;
+      }
+              p{
+          color: white;
+          margin-left: 2.5rem;
+          margin-right: 3rem;
+        }
+
+        .main-card-4{
+          display: flex;
+          gap: 2rem;
+          margin-left: 6.5rem;
+          margin-top: 2rem;
+        }
+
+        .bottom-box-1{
+          background-color: rgb(42, 38, 38);
+          width: 100%;
+          height: 32rem;
+
+
+        }
+
+        .bottom-box{
+          display: flex;
+          /* justify-content: space-around; */
+  
+        }
+        .jnu-logo{
+          width: 12rem;
+          height: 5rem;
+          border-radius: 7px;
+          margin-top: 3rem;
+          margin-left: 6.5rem;
+        }
+
+        #head-7{
+          color: #ff4f00;
+          margin-left: 6.5rem;
+          margin-top: 3rem;
+          margin-right: 7rem;
+        }
+        #info{
+          color: white;
+          margin-left: 6.5rem;
+        }
+
+        .all-logo{
+          margin-left: 37rem;
+          margin-top: 1rem;
+        }
+        #face{
+          background-color: #fff;
+          border-radius: 50%;
+          padding: 12px;
+        }
+
+
+@media screen and (max-width: 1024px) {
+  .sec-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .main-card,
+  .main-blog,
+  .main-card-4 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .card,
+  .article,
+  .button-card {
+    width: 45%;
+    margin: 1rem auto;
+  }
+
+  .company {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .comp {
+    width: 8rem;
+    height: auto;
+  }
+}
+
+/* Mobile screens (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .t-nav {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .sec-nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .but {
+    margin-top: 0.5rem;
+  }
+
+  .link {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 0.5rem;
+  }
+
+  .lin {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+  }
+
+  .img-j {
+    height: auto;
+  }
+
+  .right-box {
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 1rem;
+  }
+
+  .nav-img {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lef-img,
+  .lef-img1 {
+    margin: 1rem 0;
+    width: 90%;
+    height: auto;
+  }
+
+  .right-box-1 {
+    text-align: center;
+    margin: 1rem;
+  }
+
+  .main-card,
+  .main-blog,
+  .main-card-4 {
+    flex-direction: column;
+    margin: 0;
+    gap: 1rem;
+  }
+
+  .card,
+  .article,
+  .button-card {
+    width: 90%;
+    margin: auto;
+  }
+
+  .company {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+
+  .comp {
+    width: 6rem;
+    height: auto;
+  }
+
+  .bottom-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 1rem;
+  }
+
+  .jnu-logo {
+    margin: auto;
+  }
+
+  #head-7,
+  #info {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .all-logo {
+    margin: auto;
+    text-align: center;
+  }
+
+  .view-all {
+    margin: 2rem auto;
+    display: block;
+  }
+}
+
+    
+
+
+  </style>
+</head>
+<body>
+  <nav>
+    <!-- Top Nav -->
+    <div class="t-nav">
+      <div class="l-nav">
+        <a class="con phone" href="#"><i class="fa-solid fa-phone-volume"></i>+91 8585245652</a>
+        <a class="con email" href="#"><i class="fa-regular fa-envelope"></i>info@jagannathuniversity.org</a>
+      </div>
+      <div class="r-nav">
+        <a class="con Addmission" href="#"><i class="fa-solid fa-user"></i>Admissions 2025-26</a>
+        <a class="con contact" href="#"><i class="fa-solid fa-phone"></i>Contact us</a>
+      </div>
+    </div>
+
+    <!-- Second Nav -->
+    <div class="sec-nav">
+      <div class="left">
+        <div class="logo">
+          <img src="download.png" alt="jagannath university" />
+          <img src="naac.jpg" alt="" />
+        </div>
+        <p>Accredited by NAAC "A" Grade Granted l2-B status by UGC</p>
+      </div>
+
+      <!-- Hamburger -->
+      <label class="toggle-label" id="hamburger"><i class="fa-solid fa-bars"></i></label>
+
+      <div class="right">
+        <button class="btn">Apply Now</button>
+      </div>
+    </div>
+      <!-- Link -->
+     <div class="link">
+    <a href="#">AboutUs &#9662;</a>
+    <a href="#">Admissions &#9662;</a>
+    <a href="#">Faculties &#9662;</a>
+    <a href="#">Life @ JU &#9662;</a>
+    <a href="#">Student Zones &#9662;</a>
+    <a href="#">Examinations &#9662;</a>
+    <a href="#">Placements &#9662;</a>
+    <a href="#">Research &#9662;</a>
+    <a href="#">Events &#9662;</a>
+    <a href="#">JUIC</a>
+    <a href="#">JUEE-2025 </a>
+  </div>
+  </nav>
+
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <span class="close-btn" id="close">&times;</span>
+    <a href="#">AboutUs &#9662;</a>
+    <a href="#">Admissions &#9662;</a>
+    <a href="#">Faculties &#9662;</a>
+    <a href="#">Life @ JU &#9662;</a>
+    <a href="#">Student Zones &#9662;</a>
+    <a href="#">Examinations &#9662;</a>
+    <a href="#">Placements &#9662;</a>
+    <a href="#">Research &#9662;</a>
+    <a href="#">Events &#9662;</a>
+    <a href="#">JUIC</a>
+    <a href="#">JUEE-2025 </a>
+  </div>
+
+  <div class="image-container"><img src="slider-04.jpg" alt=""></div>
+<div class="slider-down-wala">
+
+<div class="right-wala">
+  <img src="https://d2gg9evh47fn9z.cloudfront.net/1600px_COLOURBOX1982493.jpg" alt="">
+    <!-- <img src="blog-2.jpg" alt=""> -->
+</div>
+<div class="left-wala">
+      <h1 class="first-h1">WELCOM TO JAGAN NATH UNIVERSITY</h1>
+      <br>
+      <h1 class="sec-h1">NAAC accredited University in Jaipur, Rajasthan</h1>
+      <br>
+      <p><b>Jagan Nath University, Jaipur</b> has been established by an Act of the Rajasthan State Legislature (Act No. 19 of 2008) on April 16, 2008, approved under section 2(f) by the UGC Act, 1956, accredited <b>by NAAC (2nd Cycle) with "A" grade</b> in 2022 and is member of the Association of Indian Universities (AIU). The University has also acquired a distinctive status in agriculture education of having been <b>accredited by ICAR for 5 years its B.Sc. (Hons.) Agriculture</b> program.</p>
+      <br>
+      <p><b>The University is offering UG and PG programs in the areas of...</b></p>
+      <br>
+      <button class="btn">About Us <i class="fa-solid fa-arrow-right"></i></button>
+</div>
+</div>
+
+<div class="faculties">
+  <img src="" alt="">
+</div>
+<div class="bottom-box-1">
+          <div class="bottom-box">
+
+          <div>
+          <img class="jnu-logo" src="download.png" alt="">
+          <h3 id="head-7">>> Jagannath University</h3>
+          <p id="info">NH-12, Chaksu Bypass</p>
+          <p id="info">Phone: 123-456-7890</p>
+          <p id="info">Email: info@jagannathuniversity.org</p>
+        </div>
+          <div>
+          <h3 id="head-7">>> Student Helplines</h3>
+          <p id="info">>> Committee for SC/ST/OBC</p>
+          <p id="info">>> Minority Cell</p>
+          <p id="info">>> Student's Grievance Redressal Committee</p>
+          <p id="info">>> Anti-Ragging Committee</p>
+
+        </div>>> 
+          <div>
+          <h3 id="head-7">>> Important Links</h3>
+          <p id="info">>> UGC Public Self-Disclosure</p>
+          <p id="info">>> NIRF</p>
+          <p id="info">>> New Initiatives</p>
+          <p id="info">>> ICAR Documents</p>
+          <p id="info">>> PIO & Appellate Authority</p>
+          <p id="info">>> Public Notices</p>
+        </div>
+          <div>
+          <h3 id="head-7">>> Quick Links</h3>
+          <p id="info">>> Contact Us</p>
+          <p id="info">>> Career</p>
+          <p id="info">>> Alumni</p>
+          <p id="info">>> Online Fee Payment</p>
+          <p id="info">>> Apply Online</p>
+          <p id="info">>> How to Reach</p>
+          <p id="info">>> Blogs</p>
+        </div>
+          </div>
+                      <div class="all-logo">
+                                  <a id="face" href="#"><i class="fa-brands fa-facebook"></i></a>
+                                  <a id="face" href="#"><i class="fa-brands fa-twitter"></i></a>
+                                  <a id="face" href="#"><i class="fa-brands fa-instagram"></i></a>
+                                  <a id="face" href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                      </div>
+                        <br>
+                        <hr>
+        </div>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const sidebar = document.getElementById('sidebar');
+    const closeBtn = document.getElementById('close');
+
+    hamburger.addEventListener('click', () => {
+      sidebar.classList.add('active');
+    });
+    closeBtn.addEventListener('click', () => {
+      sidebar.classList.remove('active');
+    });
+  </script>
+</body>
+</html>

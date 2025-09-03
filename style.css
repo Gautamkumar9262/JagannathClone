@@ -1,0 +1,542 @@
+    * {margin:0; padding:0; box-sizing:border-box;}
+    nav {width:100%; position:sticky; top:0; z-index:100;}
+
+    /* Top Nav */
+    .t-nav {
+        display:flex;
+        justify-content:space-between; 
+        align-items:center;
+        background-color:#ff4f00; 
+        color:white; 
+        padding:0.5rem 5rem;
+        font-family:Arial, sans-serif;
+    }
+    .l-nav, .r-nav {
+        display:flex; 
+        gap:20px;
+    }
+    .con {
+        color:white; 
+        text-decoration:none; 
+        font-size:14px;
+    }
+    .con i {
+        margin-right:8px;
+    }
+    .con:hover {
+        text-decoration:underline;
+    }
+    @media screen and (max-width:768px){
+      .t-nav{
+        justify-content:space-around;
+      }
+      .r-nav > .Addmission, .contact, .l-nav > .email{
+        display:none;
+      }
+      .r-nav::after{
+        content:'🖱️apply now'; 
+        display:table; 
+        clear:both;
+      }
+    }
+
+    /* Second Nav */
+    .sec-nav {
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center;
+      padding:1rem 4rem; 
+      background:#fff; 
+      box-shadow:0 2px 4px rgba(0,0,0,0.1);
+      position:relative;
+    }
+    .left>.logo img {
+        height:50px; 
+        align-items:center;
+    }
+    .left p {
+        font-size:14px; 
+        color:red; 
+        margin-top:5px;
+    }
+    .right .btn {
+      background:#ff4f00; 
+      color:#fff; 
+      border:none; 
+      padding:10px 20px;
+      font-size:16px; 
+      cursor:pointer; 
+      border-radius:5px;
+    }
+
+    /* Hamburger */
+    .toggle-label {
+        cursor:pointer; 
+        font-size:30px; 
+        display:none;
+    }
+    @media (max-width:952px){ 
+        .toggle-label{
+            display:block;
+        } .btn{display:none;} 
+    }
+
+    /* Sidebar Menu */
+    .sidebar {
+      position:fixed; 
+      top:0; 
+      left:-250px; 
+      width:250px; 
+      height:100%;
+      background:#f1ecec; 
+      box-shadow:2px 0 5px rgba(0,0,0,0.2);
+      overflow-y:auto; 
+      transition:left 0.3s ease; 
+      padding:20px;
+      z-index:2000;
+    }
+    .sidebar.active {
+        left:0;
+    }
+    .sidebar a {
+      display:block; 
+      padding:10px 0; 
+      text-decoration:none;
+      color:black; 
+      font-size:16px;
+    }
+    .sidebar a:hover {
+        background:#000; 
+        color:#ff4f00; 
+        padding-left:10px;
+    }
+    .close-btn {
+      font-size:25px; 
+      cursor:pointer; 
+      color:#ff4f00; 
+      text-align:right;
+      display:block; 
+      margin-bottom:20px;
+    }
+
+    .image-container img {
+      text-align:center; 
+      height:80vh; 
+      width:100%;
+    }
+
+      .img-j{
+        width: 100%;
+        height: 100vh;
+      } 
+
+
+      .nav-img{
+        display: flex;
+
+          .lef-img{
+        width: 17rem;
+        height: 33rem;
+        margin-left: 6.5rem;
+      }
+      .lef-img1{
+         width: 17rem;
+        height: 33rem;
+        margin-top: 6rem;
+        /* gap: 2rem; */
+        margin-left: 2.5rem;
+      }
+      }
+      .right-box {
+        display: flex;
+        margin-top: 6rem;
+      }
+      .right-box-1{
+        margin-left: 2.5rem;
+        margin-right: 6.5rem;
+
+        .about-us{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+        }
+      }
+
+
+
+      .heading{
+        margin-top: 7rem;
+        text-align: center;
+      }
+      .card{
+        width: 16.5rem;
+        height: 15rem;
+        margin-top: 2.5rem;
+        border: dotted;
+        border-radius: 1rem;
+      }
+      .under-card{
+        width: 6.5rem;
+        height: 6.5rem;
+        margin-top: 1.5rem;
+        color: white;
+        border-radius: 50%;
+        margin: auto;
+        background-color: #ff4f00;
+
+        .date{
+            padding-left: 2.5rem;
+        }
+      }
+          .date1{
+          margin-left: 1rem;
+          margin-right: 1rem;
+        }
+
+      .main-card{
+        display: flex;
+        gap: 2rem;
+        margin-left: 6.5rem;
+      }
+
+      .view-all{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+            margin-left: 47%;
+            margin-top: 3rem;
+      }
+
+      .faculties{
+        width: 100%;
+        height: 100vh;
+        margin-top: 5rem;
+      }
+
+      .heading-2{
+        margin-top: 4rem;
+        text-align: center;
+      }
+
+      .company{
+        width: 100%;
+        height: 10rem;
+        background-color: #ff4f00;
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 4rem;
+
+        .comp{
+          margin-top: 2.5rem;
+          width: 10rem;
+          height: 5rem;
+        }
+      }
+
+
+      #art{
+        text-align: center;
+        margin-top: 5rem;
+      }
+      .article{
+        width: 23rem;
+        height: 26rem;
+        border-radius: 7px;
+        background-color: lightgray;
+
+        .Read-more{
+            padding: 13px;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            border-radius: 5px;
+            background-color: #ff4f00;
+            color: white;
+            border: none;
+            font-weight: 500px;
+            font-size: 1rem;
+            margin-top: 1rem;
+            margin-left: 2rem;
+        }
+
+        #Feb {
+          margin-left: 2rem;
+        }
+      }
+      .blogs{
+        width: 21rem;
+        margin: auto;
+        margin-top: 1rem;
+        margin-left: 1rem;
+        border-radius: 7px;
+      }
+      .blogs-r{
+        width: 21rem;
+        height: 12rem;
+        margin: auto;
+        margin-top: 1rem;
+        margin-left: 1rem;
+        border-radius: 7px;
+      }
+      .main-blog{
+        display: flex;
+        gap: 2rem;
+        margin-left: 6.5rem;
+        margin-top: 2rem;
+      }
+
+      #head-4{
+        text-align: center;
+        margin-top: 5rem;
+      }
+
+      .card-2{
+        display: flex;
+
+        .photo-img{
+          width: 100px;
+          height: 100px;
+          border-radius: 50%;
+          margin-left: 2rem;
+          margin-top: 3rem;
+        }
+
+        .details{
+          margin-left: 3rem;
+        }
+        p{
+          color: white;
+          margin-left: 2.5rem;
+          margin-top: 3rem;
+          gap: 0%;
+        }
+      }
+
+      .button-card{
+        width: 35rem;
+        height: 20rem;
+        background-color: #ff4f00;
+      }
+              p{
+          color: white;
+          margin-left: 2.5rem;
+          margin-right: 3rem;
+        }
+
+        .main-card-4{
+          display: flex;
+          gap: 2rem;
+          margin-left: 6.5rem;
+          margin-top: 2rem;
+        }
+
+        .bottom-box-1{
+          background-color: rgb(42, 38, 38);
+          width: 100%;
+          height: 32rem;
+
+
+        }
+
+        .bottom-box{
+          display: flex;
+          /* justify-content: space-around; */
+  
+        }
+        .jnu-logo{
+          width: 12rem;
+          height: 5rem;
+          border-radius: 7px;
+          margin-top: 3rem;
+          margin-left: 6.5rem;
+        }
+
+        #head-7{
+          color: #ff4f00;
+          margin-left: 6.5rem;
+          margin-top: 3rem;
+          margin-right: 7rem;
+        }
+        #info{
+          color: white;
+          margin-left: 6.5rem;
+        }
+
+        .all-logo{
+          margin-left: 37rem;
+          margin-top: 1rem;
+        }
+        #face{
+          background-color: #fff;
+          border-radius: 50%;
+          padding: 12px;
+        }
+
+
+@media screen and (max-width: 1024px) {
+  .sec-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    height: auto;
+    padding: 1rem;
+  }
+
+  .main-card,
+  .main-blog,
+  .main-card-4 {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-left: 0;
+  }
+
+  .card,
+  .article,
+  .button-card {
+    width: 45%;
+    margin: 1rem auto;
+  }
+
+  .company {
+    flex-wrap: wrap;
+    height: auto;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .comp {
+    width: 8rem;
+    height: auto;
+  }
+}
+
+/* Mobile screens (max-width: 768px) */
+@media screen and (max-width: 768px) {
+  .t-nav {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem;
+    text-align: center;
+    gap: 0.5rem;
+  }
+
+  .sec-nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .logo {
+    justify-content: center;
+  }
+
+  .but {
+    margin-top: 0.5rem;
+  }
+
+  .link {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 0.5rem;
+  }
+
+  .lin {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    font-size: 1rem;
+  }
+
+  .img-j {
+    height: auto;
+  }
+
+  .right-box {
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem 1rem;
+  }
+
+  .nav-img {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .lef-img,
+  .lef-img1 {
+    margin: 1rem 0;
+    width: 90%;
+    height: auto;
+  }
+
+  .right-box-1 {
+    text-align: center;
+    margin: 1rem;
+  }
+
+  .main-card,
+  .main-blog,
+  .main-card-4 {
+    flex-direction: column;
+    margin: 0;
+    gap: 1rem;
+  }
+
+  .card,
+  .article,
+  .button-card {
+    width: 90%;
+    margin: auto;
+  }
+
+  .company {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 1rem;
+  }
+
+  .comp {
+    width: 6rem;
+    height: auto;
+  }
+
+  .bottom-box {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    padding: 1rem;
+  }
+
+  .jnu-logo {
+    margin: auto;
+  }
+
+  #head-7,
+  #info {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .all-logo {
+    margin: auto;
+    text-align: center;
+  }
+
+  .view-all {
+    margin: 2rem auto;
+    display: block;
+  }
+}
+
